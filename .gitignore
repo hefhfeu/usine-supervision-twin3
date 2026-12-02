@@ -34,3 +34,7 @@ Desktop.ini
 temp_edge/
 
 
+# Secrets et base locale
+.env
+**/.env
+*.sqlite3
